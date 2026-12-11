@@ -22,3 +22,14 @@ A Python-based Personal Finance Tracker developed for the MIT103 Building Blocks
 - Google Colab
 - CSV
 - GitHub
+
+## Testing
+The program was tested for:
+- Successful Admin login.
+- Successful Viewer login.
+- Admin-only transaction addition and deletion.
+- Viewer access restrictions.
+- Invalid date and amount inputs.
+- CSV saving and reloading.
+- Password verification.
+- Category total calculations.
