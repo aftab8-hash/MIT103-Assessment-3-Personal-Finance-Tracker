@@ -14,7 +14,7 @@ A Python-based Personal Finance Tracker developed for the MIT103 Building Blocks
 - Handle file and input errors.
 
 ## Files
-- `MIT103_Assessment_3.ipynb` – Main Python project notebook.
+- `MLB0001763_MIT103_A3.ipynb` – Main Python project notebook.
 - `my_transactions.csv` – Working transaction data.
 
 ## Technologies
